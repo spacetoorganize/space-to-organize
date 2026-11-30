@@ -5,17 +5,188 @@
 <nav><div class="wrap nav"><a class="brand" href="#home"><span class="mark">SO</span>SPACE TO ORGANIZE</a><div class="links"><a href="#spaces">Spaces</a><a href="#ideas">Ideas</a><a href="#resources">Resources</a><a href="#recommended">Recommended</a><a href="#planner" style="background:#665568;color:white;padding:8px 14px;border-radius:20px;font-weight:bold;text-decoration:none;">✦ Planner</a><a class="pill" href="#resources">Start here</a></div><button class="hamb" onclick="document.getElementById('m').hidden=!document.getElementById('m').hidden">☰</button></div><div id="m" hidden style="padding:0 16px 18px"><div style="display:grid;gap:12px"><a href="#spaces">Spaces</a><a href="#ideas">Ideas</a><a href="#resources">Resources</a><a href="#recommended">Recommended</a><a href="#planner">Planner</a></div></div></nav>
 <main id="home">
 <section class="hero"><div class="wrap heroGrid"><div><span class="eyebrow">For bedrooms, apartments & rentals</span><h1>Make your small space <span>work harder.</span></h1><p>Smart organization, renter-friendly upgrades, practical layouts and saveable resources designed to help you make the most of every inch.</p><div class="actions"><a class="btn primary" href="#spaces">Explore your space →</a><a class="btn" href="#resources">Get free resources</a></div><div class="heroNote">✦ Practical, achievable ideas — no major renovation required.</div></div><div class="scene"><span class="sceneTag">A calmer home starts with a better system.</span><span class="sun"></span><span class="win"></span><span class="rug"></span><span class="sofa"></span><span class="cush"></span><span class="table"></span><span class="leg"></span><span class="plant"><i class="leaf a"></i><i class="leaf b"></i><i class="leaf c"></i><i class="pot"></i></span></div></div></section>
-<section style="padding:35px 20px;background:#f7f1e8;">
-<div style="max-width:1100px;margin:auto;background:#fffdf9;border:1px solid #e8dfd3;border-radius:20px;padding:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 8px 25px rgba(0,0,0,0.06);">
-<div style="flex:1;min-width:260px;">
-<p style="letter-spacing:2px;text-transform:uppercase;color:#8d9a78;font-size:12px;font-weight:bold;">Space to Organize · Digital Planner</p>
-<h2 style="font-size:28px;color:#272a27;">Premium Plant-Friendly Small Bedroom Planner</h2>
-<p style="color:#555;line-height:1.8;">Create a bedroom that feels calmer, greener and more functional with a practical step-by-step planning workbook.</p>
-<p style="font-size:22px;font-weight:bold;color:#272a27;">$5.99</p>
-<a href="#planner" style="display:inline-block;padding:13px 24px;background:#665568;color:white;text-decoration:none;border-radius:8px;font-weight:bold;">Explore the Planner →</a>
-</div>
-</div>
+
+<style>
+.planner-section {
+  padding: 75px 20px;
+  background: #f7f1e8;
+}
+.planner-card {
+  max-width: 1100px;
+  margin: auto;
+  background: #fffdf9;
+  border: 1px solid #e8dfd3;
+  border-radius: 24px;
+  padding: 42px;
+  box-shadow: 0 12px 35px rgba(39,42,39,.07);
+}
+.planner-kicker {
+  color: #8d9a78;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.planner-card h2 {
+  color: #272a27;
+  font-size: 34px;
+  line-height: 1.25;
+  margin: 15px 0;
+}
+.planner-description {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 750px;
+}
+.planner-features {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+  margin: 28px 0;
+}
+.planner-feature {
+  background: #f7f5ef;
+  border-radius: 12px;
+  padding: 17px;
+  color: #454940;
+  line-height: 1.6;
+}
+.planner-feature strong {
+  display: block;
+  color: #272a27;
+  margin-bottom: 5px;
+}
+.planner-gallery {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 14px;
+  margin: 32px 0;
+}
+.planner-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid #e8dfd3;
+}
+.planner-price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #272a27;
+  margin: 20px 0;
+}
+.planner-buy {
+  display: inline-block;
+  background: #665568;
+  color: white !important;
+  text-decoration: none;
+  padding: 17px 32px;
+  border-radius: 9px;
+  font-weight: bold;
+  font-size: 16px;
+}
+.planner-buy:hover {
+  background: #514254;
+}
+.planner-note {
+  color: #777;
+  font-size: 13px;
+  margin-top: 15px;
+}
+@media(max-width:700px) {
+  .planner-card { padding: 24px 18px; }
+  .planner-card h2 { font-size: 27px; }
+  .planner-features { grid-template-columns: 1fr; }
+  .planner-gallery { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+
+<section class="planner-section" id="planner">
+  <div class="planner-card">
+
+    <div class="planner-kicker">
+      Space to Organize · Digital Workbook
+    </div>
+
+    <h2>Grow a Greener, More Functional Small Bedroom 🌿</h2>
+
+    <p class="planner-description">
+      Transform your bedroom into a calmer, brighter and more organized
+      space with the Premium Plant-Friendly Small Bedroom Planner.
+      This practical 12-page workbook helps you plan your bedroom layout,
+      choose suitable plants, improve lighting and organize your makeover
+      before spending money.
+    </p>
+
+    <div class="planner-features">
+      <div class="planner-feature">
+        <strong>🌿 Bedroom Planning</strong>
+        Set your vision, goals and room transformation priorities.
+      </div>
+      <div class="planner-feature">
+        <strong>☀️ Lighting & Layout</strong>
+        Plan furniture placement, measurements and lighting.
+      </div>
+      <div class="planner-feature">
+        <strong>🪴 Plant Selection</strong>
+        Explore plant care, light requirements and styling.
+      </div>
+      <div class="planner-feature">
+        <strong>✨ 7-Day Makeover</strong>
+        Follow practical action steps and preparation checklists.
+      </div>
+      <div class="planner-feature">
+        <strong>🛒 Shopping & Budget</strong>
+        Organize your shopping list and track spending.
+      </div>
+      <div class="planner-feature">
+        <strong>🌱 Maintenance Plan</strong>
+        Track your priorities and houseplant care.
+      </div>
+    </div>
+
+    <h3 style="color:#272a27;font-size:23px;">
+      Take a look inside the workbook
+    </h3>
+
+    <p class="planner-description">
+      Here are four real pages from your 12-page planner.
+    </p>
+
+    <div class="planner-gallery">
+      <img src="planner_preview_page_5.jpg"
+           alt="Bedroom layout planner preview">
+      <img src="planner_preview_page_7.jpg"
+           alt="Plant care matrix preview">
+      <img src="planner_preview_page_9.jpg"
+           alt="Seven day makeover roadmap preview">
+      <img src="planner_preview_page_10.jpg"
+           alt="Shopping and budget planner preview">
+    </div>
+
+    <div class="planner-kicker">Your digital workbook</div>
+
+    <div class="planner-price">$5.99</div>
+
+    <a class="planner-buy"
+       href="https://yasirkhan43.gumroad.com/l/fyiiiv"
+       target="_blank"
+       rel="noopener noreferrer">
+       Get Your Planner →
+    </a>
+
+    <p class="planner-note">
+      Instant digital PDF download · 12 pages · No physical product shipped.
+    </p>
+
+    <p class="planner-description">
+      Small space. Big changes. Make room for a greener, more intentional bedroom.
+    </p>
+
+  </div>
 </section>
+  
 <section class="section alt" id="spaces"><div class="wrap"><div class="head"><div><div class="kicker">Explore by space</div><h2>Start with the room<br>you want to fix.</h2></div><p>Choose a space and find practical ideas for storage, layout, organization and renter-friendly decorating.</p></div><div class="spaces"><a class="card" href="#ideas"><span class="num">01</span><h3>Small Bedrooms</h3><p>Layouts, storage and cozy upgrades.</p><span class="blob"></span></a><a class="card" href="#ideas"><span class="num">02</span><h3>Organization</h3><p>Simple systems that reduce clutter.</p><span class="blob"></span></a><a class="card" href="#ideas"><span class="num">03</span><h3>Small Apartments</h3><p>Make every corner earn its place.</p><span class="blob"></span></a><a class="card" href="#ideas"><span class="num">04</span><h3>Dorm Rooms</h3><p>Smart setups for student spaces.</p><span class="blob"></span></a><a class="card" href="#ideas"><span class="num">05</span><h3>Renters</h3><p>Beautiful changes without permanent work.</p><span class="blob"></span></a></div></div></section>
 <section class="section" id="ideas"><div class="wrap"><div class="head"><div><div class="kicker">A better way to organize</div><h2>Ideas that are useful<br>after the scroll.</h2></div><p>We focus on solutions you can actually use, measure, save and return to later.</p></div><div class="feature"><div class="featureArt"><span class="shelf"></span><span class="box x"></span><span class="box y"></span><span class="box z"></span></div><div class="featureCopy"><div class="kicker">Featured idea</div><h3>One shelf.<br>Three jobs.</h3><p>A small shelf can become a display, an everyday drop zone and a compact storage system.</p><div class="checks"><div class="check"><b>✓</b><span>Use the top surface for decor or a plant.</span></div><div class="check"><b>✓</b><span>Add baskets underneath for hidden storage.</span></div><div class="check"><b>✓</b><span>Keep daily-use items within easy reach.</span></div></div><a class="btn primary" href="#resources">See practical resources →</a></div></div></div></section>
 <section class="section alt"><div class="wrap"><div class="head"><div><div class="kicker">How it works</div><h2>Less scrolling.<br>More doing.</h2></div><p>Space to Organize turns inspiration into a simple next step.</p></div><div class="steps"><div class="step"><strong>01</strong><h3>Choose your space</h3><p>Start with your bedroom, apartment, dorm, rental or a specific clutter problem.</p></div><div class="step"><strong>02</strong><h3>Pick a solution</h3><p>Use an idea, measurement guide, layout principle or organization system.</p></div><div class="step"><strong>03</strong><h3>Save the resource</h3><p>Download a planner or checklist and use it when you actually need it.</p></div></div></div></section>
