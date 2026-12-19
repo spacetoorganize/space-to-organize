@@ -11,13 +11,14 @@
 :root{--bg:#f7f1e8;--paper:#fffdf9;--ink:#272a27;--muted:#70756c;--sage:#8d9a78;--sage2:#dfe5d5;--terr:#c97862;--line:#e8dfd3;--plum:#665568;--shadow:0 16px 42px rgba(45,39,32,.09)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
 nav{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:900;letter-spacing:.07em}.mark{width:38px;height:38px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center}.links{display:flex;gap:25px;align-items:center;font-size:14px;color:#555a53}.links a:hover{color:var(--terr)}.menu{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
-.hero{padding:24px 0 28px;background:linear-gradient(115deg,#25352e 0%,#30443a 68%,#425244 100%);color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(231,194,164,.22);border-radius:50%;right:-115px;top:-185px;box-shadow:0 0 0 34px rgba(231,194,164,.035),0 0 0 68px rgba(231,194,164,.025);pointer-events:none}.hero-grid{display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;z-index:1}.hero-copy{max-width:760px}.eyebrow,.kicker{font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--terr)}.eyebrow{display:inline-block;color:#e8c3a8;margin-bottom:3px}h1,h2,h3{font-family:Georgia,serif}h1{font-size:clamp(38px,4.4vw,54px);line-height:.98;letter-spacing:-.055em;margin:5px 0 9px;font-weight:500}h1 span{color:#e2ad8e}.hero p{font-size:15px;color:#e1e5df;max-width:520px;margin:0}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--ink);border-radius:99px;font-weight:800;font-size:13px}.btn.primary{background:var(--ink);color:#fff}.btn.light{background:transparent}.hero .btn.primary{background:#e4b293;border-color:#e4b293;color:#26362f}.hero .btn.light{border-color:rgba(255,255,255,.45);color:#fff}.btn:hover{transform:translateY(-2px)}.hero-note{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c7d0c7;margin-top:12px}
-.section{padding:68px 0}.section.paper{background:var(--paper)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:27px}.section-head h2{font-size:clamp(34px,4vw,48px);line-height:1.05;letter-spacing:-.035em;margin:7px 0 0}.section-head p{max-width:430px;color:var(--muted);margin:0}.planner-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.planner{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}.planner-visual{height:220px;display:grid;place-items:center;background:linear-gradient(140deg,#e3e8da,#f2d2c4);padding:22px}.book{width:155px;height:185px;background:#fffdf9;border:1px solid #ddd3c5;border-radius:8px;box-shadow:12px 12px 0 rgba(39,42,39,.12);padding:20px 14px;transform:rotate(-4deg);display:flex;flex-direction:column;justify-content:space-between;text-align:center}.book small{font-size:8px;letter-spacing:.12em;font-weight:900;color:#788267}.book strong{font: bold 21px/1.05 Georgia,serif}.book span{font-size:9px;color:#777}.apartment-art{background:linear-gradient(140deg,#d9d4c8,#e8bba8)}.apartment-art .book{transform:rotate(4deg);background:#28332f;color:#fff;border-color:#28332f}.apartment-art .book small,.apartment-art .book span{color:#e8c8b6}.planner-body{padding:25px;display:flex;flex-direction:column;flex:1}.planner-body h3{font-size:27px;line-height:1.1;margin:8px 0}.planner-body p{color:var(--muted);font-size:14px;margin:0 0 17px}.features{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 20px;padding:0;list-style:none;font-size:13px;color:#555a53}.features li:before{content:"✓ ";color:var(--terr);font-weight:900}.price{font-size:24px;font-weight:900;margin:0 0 14px}.planner-body .btn{align-self:flex-start}.fine{font-size:12px;color:var(--muted);margin-top:12px}
+/* Compact hero: same palette and character, less vertical space */
+.hero{padding:17px 0 19px;background:linear-gradient(115deg,#25352e 0%,#30443a 68%,#425244 100%);color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(231,194,164,.22);border-radius:50%;right:-110px;top:-170px;box-shadow:0 0 0 28px rgba(231,194,164,.035),0 0 0 56px rgba(231,194,164,.025);pointer-events:none}.hero-grid{display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;z-index:1}.hero-copy{max-width:760px}.eyebrow,.kicker{font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--terr)}.eyebrow{display:inline-block;color:#e8c3a8;margin-bottom:1px}h1,h2,h3{font-family:Georgia,serif}h1{font-size:clamp(34px,3.8vw,45px);line-height:1;letter-spacing:-.055em;margin:4px 0 6px;font-weight:500}h1 span{color:#e2ad8e}.hero p{font-size:14px;color:#e1e5df;max-width:560px;margin:0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:11px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:1px solid var(--ink);border-radius:99px;font-weight:800;font-size:13px}.btn.primary{background:var(--ink);color:#fff}.btn.light{background:transparent}.hero .btn.primary{background:#e4b293;border-color:#e4b293;color:#26362f}.hero .btn.light{border-color:rgba(255,255,255,.45);color:#fff}.btn:hover{transform:translateY(-2px)}
+.section{padding:68px 0}.section.paper{background:var(--paper)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:27px}.section-head h2{font-size:clamp(34px,4vw,48px);line-height:1.05;letter-spacing:-.035em;margin:7px 0 0}.section-head p{max-width:430px;color:var(--muted);margin:0}.planner-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.planner{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}.planner-visual{height:220px;display:grid;place-items:center;background:linear-gradient(140deg,#e3e8da,#f2d2c4);padding:22px}.book{width:155px;height:185px;background:#fffdf9;border:1px solid #ddd3c5;border-radius:8px;box-shadow:12px 12px 0 rgba(39,42,39,.12);padding:20px 14px;transform:rotate(-4deg);display:flex;flex-direction:column;justify-content:space-between;text-align:center}.book small{font-size:8px;letter-spacing:.12em;font-weight:900;color:#788267}.book strong{font: bold 17px/1.12 Georgia,serif;letter-spacing:-.025em;overflow-wrap:normal;text-wrap:balance}.book span{font-size:9px;color:#777}.apartment-art{background:linear-gradient(140deg,#d9d4c8,#e8bba8)}.apartment-art .book{transform:rotate(4deg);background:#28332f;color:#fff;border-color:#28332f}.apartment-art .book small,.apartment-art .book span{color:#e8c8b6}.planner-body{padding:25px;display:flex;flex-direction:column;flex:1}.planner-body h3{font-size:27px;line-height:1.1;margin:8px 0}.planner-body p{color:var(--muted);font-size:14px;margin:0 0 17px}.features{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 20px;padding:0;list-style:none;font-size:13px;color:#555a53}.features li:before{content:"✓ ";color:var(--terr);font-weight:900}.price{font-size:24px;font-weight:900;margin:0 0 14px}.planner-body .btn{align-self:flex-start}.fine{font-size:12px;color:var(--muted);margin-top:12px}.edition-note{font-size:12px;color:#596052;background:#f4f5ef;border-radius:10px;padding:10px 12px;margin:0 0 16px}
 .resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.resource{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.resource .emoji{font-size:25px}.resource h3{font-size:21px;margin:10px 0 5px}.resource p{font-size:13px;color:var(--muted);margin:0 0 12px}.resource a{font-size:13px;font-weight:850;color:#58654d}.all-link{display:inline-block;margin-top:22px;font-weight:850;border-bottom:1px solid var(--terr);padding-bottom:3px}
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}.about blockquote{font:36px/1.12 Georgia,serif;margin:0}.about p{color:var(--muted)}
 footer{background:var(--ink);color:#eee;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#bbb}
-@media(max-width:800px){.hero-grid,.about{display:grid;grid-template-columns:1fr}.planner-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:12px}.links{display:none}.menu{display:block}.mobile-links{padding:0 18px 18px;display:grid;gap:12px}.mobile-links[hidden]{display:none}.hero{padding:22px 0 25px}.section{padding:52px 0}}
-@media(max-width:560px){.wrap{width:calc(100% - 26px)}.hero{padding:21px 0 24px}h1{font-size:40px;max-width:390px}.hero p{font-size:14px;line-height:1.5}.actions{margin-top:13px}.hero-note{font-size:9px}.resource-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.foot{display:block}.foot small{display:block;margin-top:9px}}
+@media(max-width:800px){.hero-grid,.about{display:grid;grid-template-columns:1fr}.planner-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:12px}.links{display:none}.menu{display:block}.mobile-links{padding:0 18px 18px;display:grid;gap:12px}.mobile-links[hidden]{display:none}.hero{padding:17px 0 19px}.section{padding:52px 0}}
+@media(max-width:560px){.wrap{width:calc(100% - 26px)}.hero{padding:16px 0 18px}h1{font-size:37px;max-width:390px}.hero p{font-size:13px;line-height:1.45}.actions{margin-top:10px}.resource-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.foot{display:block}.foot small{display:block;margin-top:9px}}
 </style>
 </head>
 <body>
@@ -25,54 +26,50 @@ footer{background:var(--ink);color:#eee;padding:35px 0}.foot{display:flex;justif
  <div class="wrap nav">
   <a class="brand" href="#home"><span class="mark">SO</span>SPACE TO ORGANIZE</a>
   <div class="links"><a href="#planners">Planners</a><a href="#free">Free Resources</a><a href="#about">About</a></div>
-  <button class="menu" aria-label="Open menu" onclick="document.getElementById('mobile-links').hidden=!document.getElementById('mobile-links').hidden">☰</button>
+  <button class="menu" aria-label="Open menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-links');m.hidden=!m.hidden;this.setAttribute('aria-expanded',String(!m.hidden))">☰</button>
  </div>
  <div id="mobile-links" class="mobile-links" hidden><a href="#planners">Planners</a><a href="#free">Free Resources</a><a href="#about">About</a></div>
 </nav>
-
 <main id="home">
 <section class="hero">
  <div class="wrap hero-grid">
   <div class="hero-copy">
    <span class="eyebrow">Space to Organize&nbsp; / &nbsp;Thoughtful tools for everyday living</span>
-   <h1>Less clutter.<br><span>More living.</span></h1>
-   <p>Beautifully practical planners to make your home, your move and your everyday routines feel easier.</p>
+   <h1>Less clutter. <span>More living.</span></h1>
+   <p>Practical planners for a more organized home and an easier move.</p>
    <div class="actions"><a class="btn primary" href="#planners">Shop digital planners&nbsp; →</a><a class="btn light" href="#free">Explore free tools</a></div>
-   <div class="hero-note">Make room for what matters.</div>
   </div>
  </div>
 </section>
-
 <section class="section paper" id="planners">
  <div class="wrap">
   <div class="section-head"><div><div class="kicker">Plan with purpose</div><h2>Our digital planners</h2></div><p>Practical workbooks to help you make thoughtful decisions, stay organized and turn plans into action.</p></div>
   <div class="planner-grid">
    <article class="planner">
-    <div class="planner-visual"><div class="book"><small>SPACE TO ORGANIZE</small><strong>PLANT-FRIENDLY<br>SMALL BEDROOM</strong><span>12-page digital planner</span></div></div>
+    <div class="planner-visual"><div class="book"><small>SPACE TO ORGANIZE</small><strong>PLANT-FRIENDLY<br>SMALL<br>BEDROOM</strong><span>12-page digital planner</span></div></div>
     <div class="planner-body">
      <div class="kicker">Bedroom planning</div><h3>Plant-Friendly Small Bedroom Planner</h3>
-     <p>Create a calmer, greener and more functional bedroom. Plan your layout, lighting, plant choices and makeover before spending money.</p>
-     <ul class="features"><li>Bedroom layout & goals</li><li>Lighting and measurements</li><li>Plant selection and care</li><li>7-day makeover plan</li><li>Shopping and budget</li><li>Maintenance plan</li></ul>
+     <p>Create a brighter, greener and more functional small bedroom. Plan your furniture layout, improve lighting, choose suitable plants and follow a practical seven-day transformation roadmap.</p>
+     <ul class="features"><li>Bedroom layout and measurement planning</li><li>Natural lighting and mirror placement</li><li>Plant selection and care matrix</li><li>Four vertical greenery styling ideas</li><li>Shopping checklist and budget planner</li><li>7-Day Green Bedroom Challenge</li><li>Personal action and plant-care logs</li></ul>
      <div class="price">$5.99</div>
      <a class="btn primary" href="https://yasirkhan43.gumroad.com/l/fyiiiv" target="_blank" rel="noopener noreferrer">Get the bedroom planner →</a>
-     <div class="fine">Instant digital PDF download · No physical product shipped.</div>
+     <div class="fine">12-page digital PDF · Instant download · No physical product shipped.</div>
     </div>
    </article>
    <article class="planner">
-    <div class="planner-visual apartment-art"><div class="book"><small>SPACE TO ORGANIZE</small><strong>FIRST APARTMENT<br>SETUP KIT</strong><span>PDF planner + complete bundle</span></div></div>
+    <div class="planner-visual apartment-art"><div class="book"><small>SPACE TO ORGANIZE</small><strong>FIRST<br>APARTMENT<br>SETUP KIT</strong><span>PDF + complete bundle</span></div></div>
     <div class="planner-body">
      <div class="kicker">Moving & home setup</div><h3>First Apartment Setup Kit</h3>
-     <p>Go from move-in overwhelm to a clear plan. Organize your timeline, inspect and measure your space, manage your budget and set up room by room.</p>
-     <ul class="features"><li>4-week moving countdown</li><li>Apartment inspection guide</li><li>Furniture measurement tracker</li><li>Budget and expense tools</li><li>Shopping and box trackers</li><li>Room-by-room setup plan</li></ul>
-     <div class="price">From $9.99</div>
+     <p>Plan your move from the first apartment walkthrough to a functional home. Inspect, measure, prepare, shop smart, unpack and settle in with a clear seven-phase system.</p>
+     <ul class="features"><li>Four-week move countdown</li><li>Apartment inspection and condition log</li><li>Room measurements and furniture-fit planning</li><li>First-24-hours essentials checklist</li><li>Shopping priorities and comparison tools</li><li>Setup budget and expense tracker</li><li>Printable box labels and unpacking tracker</li><li>Room-by-room setup and settling-in plans</li></ul>
+     <div class="edition-note"><strong>Standard PDF — $9.99:</strong> 21-page printable workbook.<br><strong>Complete Bundle — $16.99:</strong> PDF, interactive fillable HTML workbook and six copy-and-paste companion trackers for Google Sheets, Excel or Notion.</div>
      <a class="btn primary" href="https://yasirkhan43.gumroad.com/l/first-apartment-setup-kit" target="_blank" rel="noopener noreferrer">Choose your edition →</a>
-     <div class="fine">Standard PDF $9.99 · Complete Bundle $16.99 · Digital download.</div>
+     <div class="fine">Instant digital download · No physical product shipped.</div>
     </div>
    </article>
   </div>
  </div>
 </section>
-
 <section class="section" id="free">
  <div class="wrap">
   <div class="section-head"><div><div class="kicker">Start for free</div><h2>Helpful resources</h2></div><p>Free printable tools for common small-space and home-planning tasks.</p></div>
@@ -84,7 +81,6 @@ footer{background:var(--ink);color:#eee;padding:35px 0}.foot{display:flex;justif
   <a class="all-link" href="resources.html">View all free resources →</a>
  </div>
 </section>
-
 <section class="section paper" id="about">
  <div class="wrap about">
   <blockquote>“A small home doesn't need less personality. It needs better systems.”</blockquote>
